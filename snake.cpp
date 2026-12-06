@@ -8,7 +8,7 @@ using namespace std;
 const int Cellsize = 30; //Initialize varaibles used to make the screen
 const int Cellcount = 25;
 int main(){
-
+cout << "Hello";
 int Screen = Cellsize * Cellcount; //Screen size.
 
 Color black{0,0,0,255}; 
