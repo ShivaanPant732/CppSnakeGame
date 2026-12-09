@@ -1,4 +1,5 @@
 # C++ Snake Game
+(The git is kinda messy I think because I deleted the repo at first thinking I wasn't gonna finish the project)
 
 A classic Snake game written in C++ using [raylib](https://www.raylib.com/). My first C++ Project
 
